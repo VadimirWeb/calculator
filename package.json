@@ -18,7 +18,7 @@
   "author": "Vadim Makarov",
   "license": "ISC",
   "devDependencies": {
-    "electron": "^7.1.9",
+    "electron": "^35.7.5",
     "electron-builder": "^22.4.1"
   }
 }
